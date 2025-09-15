@@ -1,0 +1,26 @@
+
+# Unreal / Visual Studio / DerivedDataCache
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.VC.db
+*.sln
+*.opensdf
+*.sdf
+*.suo
+
+# User / Build artifacts
+*.log
+*.tlog
+*.pdb
+*.obj
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup
+*_BuiltData.uasset
+*.tmp

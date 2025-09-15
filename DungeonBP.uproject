@@ -1,0 +1,13 @@
+
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.4",
+  "Category": "Blueprint",
+  "Description": "Blueprint-only procedural dungeon skeleton with UI and docs.",
+  "Modules": [],
+  "Plugins": [
+    { "Name": "EditorScriptingUtilities", "Enabled": true },
+    { "Name": "PythonScriptPlugin", "Enabled": true }
+  ],
+  "TargetPlatforms": [ "Win64", "Linux", "Mac" ]
+}
